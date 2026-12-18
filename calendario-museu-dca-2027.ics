@@ -1,0 +1,908 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Museu Desvendando o Ceu Austral//Calendario 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Museu DCA - Calendario 2027
+X-WR-TIMEZONE:America/Recife
+BEGIN:VEVENT
+UID:museu-dca-event-20270101-7@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Confraternização Universal
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270109-16@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Dia do Astronauta
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270208-25@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Carnaval — segunda-feira
+DESCRIPTION:Calendário do TRF5 · sem expediente. Calendário próprio do 
+ TRF5\; não é feriado municipal geral.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270209-34@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Carnaval — terça-feira
+DESCRIPTION:Calendário do TRF5 · sem expediente. Calendário próprio do 
+ TRF5\; não é feriado municipal geral.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270210-43@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Quarta-feira de Cinzas
+DESCRIPTION:Ponto facultativo no TRF5. Ponto facultativo indicado no calend
+ ário do TRF5.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270211-52@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Dia Internacional das Mulheres e Meninas na Ciência
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270226-61@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Descoberta do Cometa Olinda
+DESCRIPTION:Marco histórico indicado no plano. Marco histórico indicado n
+ o plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270306-70@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Data Magna de Pernambuco
+DESCRIPTION:Feriado oficial · estadual. Feriado civil estadual.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270308-79@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Dia Internacional das Mulheres
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270320-88@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Equinócio de outono
+DESCRIPTION:Evento astronômico do plano. Evento astronômico previsto no p
+ lano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270326-97@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Sexta-feira da Paixão
+DESCRIPTION:Feriado oficial · municipal. Feriado religioso municipal do Re
+ cife.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270328-106@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Domingo de Páscoa
+DESCRIPTION:Data religiosa · domingo. Data religiosa\; não constitui feri
+ ado adicional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270408-115@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Dia Mundial da Astronomia
+DESCRIPTION:Data comemorativa indicada no plano. Data indicada no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270421-124@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Tiradentes
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270501-133@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Dia do Trabalho
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270503-142@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Dia Internacional do Sol
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270506-151@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Dia Nacional da Matemática
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270516-160@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Dia Internacional da Luz
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270519-169@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:Dia do Físico
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270527-178@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Corpus Christi
+DESCRIPTION:Ponto facultativo no TRF5. Ponto facultativo no TRF5\; não é 
+ feriado municipal geral.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270529-187@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Eclipse de Sobral
+DESCRIPTION:Marco histórico indicado no plano. Marco histórico indicado n
+ o plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270621-196@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Solstício de inverno e Experimento de Eratóstenes
+DESCRIPTION:Eventos especiais do plano. Atividade especial e evento astron
+ ômico previstos no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270623-205@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:Véspera de São João
+DESCRIPTION:Ponto facultativo no TRF5. Ponto facultativo no calendário do 
+ TRF5.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270624-214@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:São João
+DESCRIPTION:Feriado oficial · municipal. Feriado municipal do Recife.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270630-223@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Asteroid Day — Dia do Asteroide
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270708-232@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:Dia Nacional da Ciência
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270716-241@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Nossa Senhora do Carmo — Padroeira do Recife
+DESCRIPTION:Feriado oficial · municipal. Feriado religioso municipal do Re
+ cife.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270720-250@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Dia Internacional da Lua
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270819-259@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:Queda do Meteorito de Santa Filomena
+DESCRIPTION:Marco histórico indicado no plano. Data de referência indicad
+ a no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270907-268@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:Independência do Brasil
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20270919-277@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:Noite Internacional de Observação da Lua
+DESCRIPTION:Data indicada no plano · confirmar edição anual. Data do pla
+ no\; confirmar a edição anual.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271001-286@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Queda do Meteorito Serra do Magé
+DESCRIPTION:Marco histórico indicado no plano. Data de referência indicad
+ a no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271004-295@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271011
+SUMMARY:Semana Mundial do Espaço (04 a 10/10)
+DESCRIPTION:Período comemorativo do plano. Período indicado no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271012-304@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Nossa Senhora Aparecida
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271028-313@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Dia do Servidor Público
+DESCRIPTION:Ponto facultativo no TRF5 · confirmar ato local. Calendário d
+ o TRF5\; confirmar eventual ato aplicável ao Museu.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271102-322@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:Finados
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271115-331@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Proclamação da República
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271119-340@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:Dia da Bandeira
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271120-349@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:Dia Nacional de Zumbi e da Consciência Negra
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271202-358@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Dia Nacional da Astronomia
+DESCRIPTION:Data comemorativa do plano. Data temática prevista no plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271206-367@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271207
+SUMMARY:Trânsito de Vênus (1882)
+DESCRIPTION:Marco histórico indicado no plano. Marco histórico indicado n
+ o plano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271208-376@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:Nossa Senhora da Conceição
+DESCRIPTION:Feriado oficial · municipal. Feriado religioso municipal do Re
+ cife.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271221-385@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271221
+DTEND;VALUE=DATE:20271222
+SUMMARY:Solstício de verão
+DESCRIPTION:Evento astronômico do plano. Evento astronômico previsto no p
+ lano.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-event-20271225-394@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Natal
+DESCRIPTION:Feriado oficial · nacional. Feriado nacional.
+LOCATION:Museu de Ciencias Desvendando o Ceu Austral - UFRPE, Recife, Perna
+ mbuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270107T202400Z-0@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270107T202400Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 17:24 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270115T203400Z-1@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270115T203400Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 17:34 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270122T121700Z-2@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270122T121700Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 09:17 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270129T105500Z-3@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270129T105500Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 07:55 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270206T155600Z-4@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270206T155600Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 12:56 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270214T075800Z-5@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270214T075800Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 04:58 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270220T232300Z-6@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270220T232300Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 20:23 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270228T051600Z-7@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270228T051600Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 02:16 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270308T092900Z-8@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270308T092900Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 06:29 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270315T162500Z-9@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270315T162500Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 13:25 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270322T104400Z-10@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270322T104400Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 07:44 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270330T005400Z-11@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270330T005400Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 21:54 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270406T235100Z-12@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270406T235100Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 20:51 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270413T225600Z-13@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270413T225600Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 19:56 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270420T222700Z-14@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270420T222700Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 19:27 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270428T201800Z-15@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270428T201800Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 17:18 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270506T105800Z-16@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270506T105800Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 07:58 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270513T044400Z-17@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270513T044400Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 01:44 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270520T105900Z-18@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270520T105900Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 07:59 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270528T135800Z-19@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270528T135800Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 10:58 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270604T194000Z-20@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270604T194000Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 16:40 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270611T105600Z-21@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270611T105600Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 07:56 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270619T004400Z-22@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270619T004400Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 21:44 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270627T045400Z-23@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270627T045400Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 01:54 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270704T030200Z-24@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270704T030200Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 00:02 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270710T183900Z-25@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270710T183900Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 15:39 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270718T154500Z-26@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270718T154500Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 12:45 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270726T165500Z-27@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270726T165500Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 13:55 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270802T100500Z-28@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270802T100500Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 07:05 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270809T045400Z-29@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270809T045400Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 01:54 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270817T072900Z-30@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270817T072900Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 04:29 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270825T022700Z-31@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270825T022700Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 23:27 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270831T174100Z-32@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270831T174100Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 14:41 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270907T183100Z-33@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270907T183100Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 15:31 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270915T230300Z-34@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270915T230300Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 20:03 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270923T102000Z-35@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270923T102000Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 07:20 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20270930T023600Z-36@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20270930T023600Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 23:36 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271007T114700Z-37@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271007T114700Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 08:47 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271015T134700Z-38@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271015T134700Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 10:47 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271022T172900Z-39@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271022T172900Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 14:29 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271029T133600Z-40@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271029T133600Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 10:36 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271106T080000Z-41@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271106T080000Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 05:00 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271114T032600Z-42@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271114T032600Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 00:26 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271121T004800Z-43@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271121T004800Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 21:48 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271128T032400Z-44@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271128T032400Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 00:24 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271206T052200Z-45@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271206T052200Z
+SUMMARY:Fase da Lua — Quarto Crescente
+DESCRIPTION:Quarto Crescente às 02:22 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271213T160900Z-46@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271213T160900Z
+SUMMARY:Fase da Lua — Lua Cheia
+DESCRIPTION:Lua Cheia às 13:09 (horário de Recife). Horário local: Ameri
+ ca/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271220T091100Z-47@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271220T091100Z
+SUMMARY:Fase da Lua — Quarto Minguante
+DESCRIPTION:Quarto Minguante às 06:11 (horário de Recife). Horário local
+ : America/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+BEGIN:VEVENT
+UID:museu-dca-moon-20271227T201200Z-48@ufrpe.br
+DTSTAMP:20261218T000000Z
+DTSTART:20271227T201200Z
+SUMMARY:Fase da Lua — Lua Nova
+DESCRIPTION:Lua Nova às 17:12 (horário de Recife). Horário local: Americ
+ a/Recife (UTC-3). Fonte: U.S. Naval Observatory.
+LOCATION:Recife, Pernambuco, Brasil
+END:VEVENT
+END:VCALENDAR
